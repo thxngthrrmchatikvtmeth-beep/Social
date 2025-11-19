@@ -1,0 +1,181 @@
+/* ----------------------------------------
+   Dashboard Layout
+---------------------------------------- */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    background: var(--card-bg);
+}
+
+.sidebar { /*แถบม่วง*/
+    flex: 0 0 240px;
+    background: var(--primary-color);
+    padding: 30px 20px;
+    color: #fff;
+  }
+
+.logo-container {
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.logo-utcc {
+    color: var(--secondary-color);
+    font-size: 2.5rem;
+    margin-left: 15%;
+}
+
+.logo-social {
+    font-size: 1.7rem;
+    color: #fff;
+}
+
+/* Menu */
+.nav-menu .nav-item {
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+.nav-menu .nav-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+.nav-menu .nav-item.active {
+    background: var(--secondary-color);
+    color: #000;
+}
+.nav-menu .nav-item i {
+    margin-right: 15px;
+}
+
+/* -------- Main Content -------- */
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+}
+
+/* Header */
+.header-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* ----------------------------------------
+   GRID (12 COLUMNS)
+---------------------------------------- */
+.widgets-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px;
+}
+
+/* Row 1 */
+.widget-metrics {
+    grid-column: 1 / span 12;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+/* Row 2 */
+.widget-trend {
+    grid-column: 1 / span 6;
+}
+
+.widget-faculty {
+    grid-column: 7 / span 6;
+}
+
+/* Row 3 */
+.widget-latest {
+    grid-column: 1 / span 12;
+}
+
+/* -------- Widgets -------- */
+.widget-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.widget-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Metrics Card */
+.metric-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.metric-value {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.metric-sub {
+    color: #475569;
+    margin-top: 4px;
+}
+
+/* Pills */
+.pill {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.pill-positive { background: #dcfce7; color: #166534; }
+.pill-neutral { background: #e2e8f0; color: #334155; }
+.pill-negative { background: #fee2e2; color: #991b1b; }
+
+/* Table */
+.table {
+    width: 100%;
+}
+.t-head,
+.t-row {
+    display: grid;
+    grid-template-columns: 2.4fr 1fr 1fr 1fr 0.8fr;
+    padding: 10px 0;
+}
+.t-head {
+    font-weight: 700;
+    color: #475569;
+}
+.t-row {
+    border-bottom: 1px dashed #e2e8f0;
+}
+.t-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Legend */
+.legend-inline {
+    margin-top: 10px;
+}
+.legend-inline .dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    margin-right: 6px;
+}
+
+/* Errors */
+.error-card {
+    background: #ffe4e6;
+    border: 1px solid #ef4444;
+    color: #991b1b;
+}
