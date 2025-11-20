@@ -216,10 +216,10 @@ export default function Trends() {
                     <Link to="/trends" className="nav-item active">
                         <i className="fas fa-stream"></i><span>Trends</span>
                     </Link>
-                    <Link to="/settings" className="nav-item">
-                        <i className="fas fa-cog"></i><span>Settings</span>
+                    <Link to="/notifications" className="nav-item">
+                        <i className="fas fa-cog"></i><span>Notifications</span>
                     </Link>
-                    <Link to="/trends-new" className="nav-item">
+                    <Link to="/keywords" className="nav-item">
                         <i className="fas fa-stream"></i><span>Keywords</span>
                     </Link>
                 </nav>

@@ -10,9 +10,9 @@ import { useState } from "react";
 import Homepage from "./Homepage";   // ใช้แสดง mentions
 import Dashboard from "./Dashboard";
 import Trends from "./Trends";
-import Settings from "./Settings";
+import Notifications from "./Notifications";
 import Pageone from "./Pageone";     // หน้า login
-import Trends2 from "./Keywords";     // หน้า Trends ใหม่
+import Keywords from "./Keywords";     // หน้า Trends ใหม่
 
 // component เช็ก login
 function RequireAuth({ isLoggedIn, children }) {
@@ -64,22 +64,22 @@ export default function App() {
           }
         />
 
-        {/* Settings */}
+        {/* Notifications */}
         <Route
-          path="/settings"
+          path="/notifications"
           element={
             <RequireAuth isLoggedIn={isLoggedIn}>
-              <Settings />
+              <Notifications />
             </RequireAuth>
           }
         />
 
-        {/* ✅ Trends ใหม่ (เมนูที่สร้างเพิ่ม) */}
+        {/* ✅ keywords ใหม่ (เมนูที่สร้างเพิ่ม) */}
         <Route
-          path="/trends-new"         // ให้ Link ใน sidebar ชี้ path นี้
+          path="/keywords"         // ให้ Link ใน sidebar ชี้ path นี้
           element={
             <RequireAuth isLoggedIn={isLoggedIn}>
-              <Trends2 />
+              <Keywords />
             </RequireAuth>
           }
         />

@@ -117,10 +117,10 @@ export default function SettingsPage() {
                     <Link to="/trends" className="nav-item">
                         <i className="fas fa-stream"></i><span>Trends</span>
                     </Link>
-                    <Link to="/settings" className="nav-item active">
-                        <i className="fas fa-cog"></i><span>Settings</span>
+                    <Link to="/notifications" className="nav-item active">
+                        <i className="fas fa-cog"></i><span>Notifications</span>
                     </Link>
-                    <Link to="/trends-new" className="nav-item">
+                    <Link to="/keywords" className="nav-item">
                         <i className="fas fa-chart-line"></i>
                         <span>Keywords</span>
                     </Link>
@@ -131,7 +131,7 @@ export default function SettingsPage() {
             <div className="main-content">
                 <header className="main-header">
                     <div className="header-left">
-                        <h1 className="header-title">Settings</h1>
+                        <h1 className="header-title">Notifications</h1>
                         {updatedAt && (
                                  <div style={{color:"var(--muted)", fontSize:14, marginTop:4}}>
                                        อัปเดตล่าสุด: {String(updatedAt).replace("T"," ").slice(0,19)}
@@ -158,22 +158,6 @@ export default function SettingsPage() {
                 )}
 
                 <main className="widgets-grid">{/* ใช้กริดเดียวกับหน้าอื่น */}
-                    {/* Theme */}
-                    <div className="widget-card">
-                        <h3 className="widget-title">Theme</h3>
-                        <div className="form-row">
-                            <label className="radio">
-                                <input type="radio" name="theme" checked={theme === "LIGHT"} onChange={() => setTheme("LIGHT")} />
-                                โทนสว่าง (ฟ้า/เทาอ่อน)
-                            </label>
-                        </div>
-                        <div className="form-row">
-                            <label className="radio">
-                                <input type="radio" name="theme" checked={theme === "DARK"} onChange={() => setTheme("DARK")} />
-                                โทนเข้ม (Dark/Night)
-                            </label>
-                        </div>
-                    </div>
 
                     {/* Notifications */}
                     <div className="widget-card">

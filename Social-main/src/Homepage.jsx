@@ -235,10 +235,10 @@ function Homepage() {
                     <Link to="/trends" className="nav-item">
                         <span>Trends</span>
                     </Link>
-                    <Link to="/settings" className="nav-item">
-                        <span>Settings</span>
+                    <Link to="/notifications" className="nav-item">
+                        <span>Notifications</span>
                     </Link>
-                    <Link to="/trends-new" className="nav-item">
+                    <Link to="/keywords" className="nav-item">
                         <i className="fas fa-chart-line"></i>
                         <span>Keywords</span>
                     </Link>

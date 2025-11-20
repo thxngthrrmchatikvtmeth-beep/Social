@@ -114,11 +114,11 @@ export default function Keyword() {
             <i className="fas fa-stream"></i>
             <span>Trends</span>
           </Link>
-          <Link to="/settings" className="nav-item">
+          <Link to="/notifications" className="nav-item">
             <i className="fas fa-cog"></i>
-            <span>Settings</span>
+            <span>Notifications</span>
           </Link>          
-          <Link to="/trends2" className="nav-item active">
+          <Link to="/keywords" className="nav-item active">
             <i className="fas fa-stream"></i>
             <span>Keywords</span>
           </Link>

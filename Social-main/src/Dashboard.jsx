@@ -161,11 +161,11 @@ export default function Dashboard() {
                         <i className="fas fa-stream"></i>
                         <span>Trends</span>
                     </Link>
-                    <Link to="/settings" className="nav-item">
+                    <Link to="/notifications" className="nav-item">
                         <i className="fas fa-cog"></i>
-                        <span>Settings</span>
+                        <span>Notifications</span>
                     </Link>
-                    <Link to="/trends-new" className="nav-item">
+                    <Link to="/keywords" className="nav-item">
                         <i className="fas fa-chart-line"></i>
                         <span>Keywords</span>
                     </Link>
